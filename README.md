@@ -1,0 +1,1 @@
+# rollbet-mines-predictor
