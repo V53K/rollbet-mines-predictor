@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Rollbet.gg Mines Predictor",
+  "version": "1.0",
+  "description": "Chaos predictor for Mines: flags safes/bombs, collects data.",
+  "permissions": ["storage", "activeTab", "downloads"],
+  "host_permissions": ["https://rollbet.gg/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://rollbet.gg/mines*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Mines Predictor"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
